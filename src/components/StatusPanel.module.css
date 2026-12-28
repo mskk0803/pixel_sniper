@@ -1,0 +1,297 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card {
+  padding: 16px;
+}
+
+.targetRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.targetEmoji {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  border-radius: 14px;
+  background: var(--bg-subtle);
+  border: 2px solid var(--border-strong);
+  flex-shrink: 0;
+}
+
+.targetMeta {
+  min-width: 0;
+  flex: 1;
+}
+
+.targetEyebrow {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+}
+
+.targetName {
+  margin: 2px 0;
+  font-size: 1.35rem;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.targetTagline {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+}
+
+/* Delayed HP Bar */
+.hpHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.sectionTitle {
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: var(--ink-secondary);
+  text-transform: uppercase;
+}
+
+.hpValue {
+  font-family: var(--font-mono);
+  font-size: 1.65rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.hpDanger {
+  color: var(--accent-red);
+}
+
+.hpBarTrack {
+  position: relative;
+  height: 28px;
+  border-radius: 10px;
+  background: #1e2433;
+  border: 2.5px solid var(--border-strong);
+  overflow: hidden;
+}
+
+.hpDelayed {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  background: #ffd43b;
+  transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hpCurrent {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  transition: width 0.18s ease-out, background-color 0.25s ease;
+}
+
+.koMarker {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 2.5px;
+  background: #ffffff;
+  z-index: 3;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.7);
+}
+
+.koMarkerLabel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.koPill {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 59, 92, 0.12);
+  color: var(--accent-red-dark);
+  font-weight: 800;
+}
+
+/* Ammo */
+.ammoRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1.5px dashed var(--border-soft);
+}
+
+.bullets {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bullet {
+  width: 22px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.bulletSpent {
+  opacity: 0.24;
+  transform: scale(0.84) translateY(3px);
+}
+
+.ammoCount {
+  font-family: var(--font-mono);
+  font-weight: 900;
+  font-size: 1rem;
+}
+
+/* TOP 3 Predictions */
+.predList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.predItem {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.predTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.predName {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bugBadge {
+  font-size: 0.68rem;
+  font-weight: 900;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: var(--accent-purple);
+  color: #ffffff;
+}
+
+.predPct {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+}
+
+.predTrack {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 1.5px solid var(--border-strong);
+  overflow: hidden;
+}
+
+.predFill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.25s ease-out;
+}
+
+/* PCA Destruction Meter */
+.pcaHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.pcaPct {
+  font-family: var(--font-mono);
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: var(--accent-purple);
+}
+
+.pcaTrack {
+  height: 14px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 2px solid var(--border-strong);
+  overflow: hidden;
+}
+
+.pcaFill {
+  height: 100%;
+  background: linear-gradient(90deg, #2979ff, #7c4dff, #ff3b5c);
+  transition: width 0.3s ease-out;
+}
+
+.pcaSub {
+  margin: 6px 0 0;
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+  font-weight: 600;
+}
+
+/* Shot Feed */
+.shotLog {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.shotChip {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-strong);
+}
+
+.chipCritical {
+  background: #ffe3e8;
+  color: #b51232;
+}
+
+.chipHit {
+  background: #e3efff;
+  color: #1652b8;
+}
+
+.chipGraze {
+  background: #edf1f8;
+  color: #515d75;
+}

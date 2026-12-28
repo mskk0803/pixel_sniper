@@ -1,0 +1,183 @@
+.wrapper {
+  width: 100%;
+  max-width: 760px;
+  margin: auto;
+  padding: 28px 16px 40px;
+}
+
+.heroCard {
+  padding: 36px 28px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #141926;
+  color: #ffd43b;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2.1rem, 6vw, 3.3rem);
+  font-weight: 950;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  color: var(--ink-primary);
+}
+
+.titleAccent {
+  color: var(--accent-red);
+}
+
+.subtitle {
+  margin: 14px auto 0;
+  max-width: 540px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--ink-secondary);
+}
+
+.spriteParade {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 24px 0 26px;
+}
+
+.spriteChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: var(--bg-subtle);
+  border: 2px solid var(--border-strong);
+  font-size: 0.85rem;
+  font-weight: 800;
+}
+
+.modeSelector {
+  display: inline-flex;
+  gap: 10px;
+  margin-bottom: 22px;
+  padding: 6px;
+  border-radius: 14px;
+  background: var(--bg-subtle);
+  border: 2px solid var(--border-strong);
+}
+
+.modeBtn {
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.modeBtnActive {
+  background: #141926;
+  color: #ffffff;
+}
+
+.ctaArea {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.startBtn {
+  min-width: 280px;
+  padding: 16px 32px;
+  font-size: 1.15rem;
+  letter-spacing: 0.04em;
+}
+
+.engineStatus {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2.5px solid var(--border-soft);
+  border-top-color: var(--accent-red);
+  animation: spin 0.7s linear infinite;
+}
+
+.readyDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent-green);
+}
+
+.rulesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+  text-align: left;
+}
+
+.ruleBox {
+  padding: 14px;
+  border-radius: 12px;
+  background: var(--bg-subtle);
+  border: 2px solid var(--border-strong);
+}
+
+.ruleTitle {
+  font-size: 0.84rem;
+  font-weight: 900;
+  margin-bottom: 4px;
+}
+
+.ruleDesc {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  color: var(--ink-secondary);
+  font-weight: 600;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 640px) {
+  .heroCard {
+    padding: 26px 18px;
+  }
+
+  .rulesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .startBtn {
+    width: 100%;
+    min-width: 0;
+  }
+}
